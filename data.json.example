@@ -1,0 +1,22 @@
+{
+  "provider": "openai-compatible",
+  "ollamaVisionBaseUrl": "http://127.0.0.1:11434",
+  "ollamaPolishBaseUrl": "http://127.0.0.1:11434",
+  "visionModel": "qwen2.5vl:7b",
+  "polishModel": "qwen2.5vl:7b",
+  "openaiVisionBaseUrl": "https://api.openai.com/v1",
+  "openaiPolishBaseUrl": "https://api.openai.com/v1",
+  "openaiVisionApiKey": "sk-your-key-here",
+  "openaiPolishApiKey": "sk-your-key-here",
+  "openaiVisionModel": "gpt-4.1-mini",
+  "openaiPolishModel": "gpt-4.1-mini",
+  "requestTimeoutMs": 120000,
+  "maxChunkChars": 15000,
+  "imageConcurrency": 3,
+  "debugLogging": true,
+  "generateImageGallery": true,
+  "outputSuffix": ".ocr",
+  "treeSelectionExpandedPaths": [],
+  "imageExtractPrompt": "你将看到一张课程笔记或资料图片。\n请输出该图片的 Markdown 转写稿，并做轻微润色让语句更通顺。\n要求：\n1. 优先保留原始信息，不要编造图片里没有的内容。\n2. 允许适度调整语序、补足省略主语、统一术语写法。\n3. 公式使用 Markdown 数学格式，行内公式用 $...$，块级公式用 $$...$$。\n4. 实在看不清或无法确定的内容标记为 [无法辨认]。\n5. 只输出 Markdown 正文，不要额外解释。",
+  "finalPolishPrompt": "你将收到按图片顺序整理的多段 OCR 笔记文本。\n请在尽量保留原始内容的前提下，整理成一份连续、流畅、结构清晰的课程笔记（Markdown）。\n要求：\n1. 允许适度增删改以提升连贯性，但不要引入明显超出原文的新知识点。\n2. 对重复内容合并，对碎片内容补全衔接语。\n3. 公式统一使用 Markdown 数学格式。\n4. 仍无法确定的内容保留 [无法辨认] 标记，不要猜测。\n5. 注意识别文本中的层级结构。\n6. 只输出最终 Markdown 正文，不要解释处理过程。"
+}

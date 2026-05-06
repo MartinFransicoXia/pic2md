@@ -1,0 +1,10 @@
+{
+  "id": "pic2md-ocr",
+  "name": "Pic2Md OCR",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Turn images in notes or folders into OCR markdown and organize them into complete notes with Ollama or OpenAI-compatible APIs.",
+  "author": "BBX",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
